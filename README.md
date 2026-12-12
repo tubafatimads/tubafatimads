@@ -1,14 +1,14 @@
 
 # 👋 Hi, I'm Tuba Fatima
 
-🎓 **B.Ed. Student | 📊 Data Science Analysis with AI Student**
+# 🎓 Graduation Completed
+# 📊 Currently Learning Data science analysis with ai 
 
-**Learning • Building • Growing** 
+**Learning • Building • Growing**
 
 ## 👩‍💻 About Me
 
-I'm Tuba Fatima, a B.Ed. student and a Data Science Analysis with AI learner. I'm passionate about technology, data, creativity and self growth.
-Currently building my skills step by step to create a better future. 💜
+I'm Tuba Fatima, a Data science analysis with ai learner. I'm passionate about technology, data, creativity and self-growth.and building my technical skills step by step to create a better future. 💜
 
 ## 💡 Currently Learning
 
@@ -53,7 +53,7 @@ Currently building my skills step by step to create a better future. 💜
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tubafatima883@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tuba-fatima-469474441)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tuba-fatima-)
 
 ### ✍️ Random Dev Quote
 
