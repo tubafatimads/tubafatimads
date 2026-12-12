@@ -1,8 +1,8 @@
 
 # 👋 Hi, I'm Tuba Fatima
 
-# 🎓 Graduation Completed
-# 📊 Currently Learning Data science analysis with ai 
+### 🎓 Graduation Completed
+### 📊 Currently Learning Data science analysis with ai 
 
 **Learning • Building • Growing**
 
